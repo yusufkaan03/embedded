@@ -502,6 +502,3 @@ Lis3dsh_StatusTypeDef readAxesMg(Lis3dsh_t *sensor, int16_t *value_x, int16_t *v
 	return status;
 }
 
-
-
-

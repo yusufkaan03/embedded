@@ -228,7 +228,7 @@ int main(void)
 
   uint8_t init_counter = 0U;
 
-  uint32_t delay_time = 2000U;
+  uint32_t delay_time = 1000U;
 
   void LIS3DSH_Workflow(void)
   {
@@ -268,11 +268,11 @@ int main(void)
 
 			  	  uart_send("--------------------------------------\r\n");
 
-			  	  uart_send("X_AXIX_MG: ");
+			  	  uart_send("X_AXIS_MG: ");
 			  	  uart_send_int16(x_mg);
-			  	  uart_send("\r\nY_AXIX_MG: ");
+			  	  uart_send("\r\nY_AXIS_MG: ");
 			  	  uart_send_int16(y_mg);
-			  	  uart_send("\r\nZ_AXIX_MG: ");
+			  	  uart_send("\r\nZ_AXIS_MG: ");
 			  	  uart_send_int16(z_mg);
 
 			  	  mgToGCharFix(x_char, 10U, x_mg);

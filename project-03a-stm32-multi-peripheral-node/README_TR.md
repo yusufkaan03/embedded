@@ -103,28 +103,28 @@ Adım 1 tamamlandığında:
 
 ### 4.4 STM32 ↔ Sensör Pin Bağlantıları
 
-| İşlev | LIS3DSH | STM32 pini | STM32 Peripheral |
-|---|---|---|---|
-| SPI Clock | SPC | PA5 | SPI1_SCK |
-| Master → Sensor | SDI | PA7 | SPI1_MOSI |
-| Sensor → Master | SDO | PA6 | SPI1_MISO |
-| Chip Select | CS | PE3 | GPIO |
-| Interrupt 1 | INT1 | PE0 | GPIO/EXTI |
-| Interrupt 2 | INT2 | PE1 | GPIO/EXTI |
+| İşlev           | LIS3DSH | STM32 pini | STM32 Peripheral |
+| --------------- | ------- | ---------- | ---------------- |
+| SPI Clock       | SPC     | PA5        | SPI1_SCK         |
+| Master → Sensor | SDI     | PA7        | SPI1_MOSI        |
+| Sensor → Master | SDO     | PA6        | SPI1_MISO        |
+| Chip Select     | CS      | PE3        | GPIO             |
+| Interrupt 1     | INT1    | PE0        | GPIO/EXTI        |
+| Interrupt 2     | INT2    | PE1        | GPIO/EXTI        |
 
 ### 4.5 SPI Gereksinimleri
 
-| Özellik | Değer | 
-| --- | --- |
-| Maximum SPI clock | 10 MHz |
-| Minimum Clock Period | 100 ns |
-| Clock idle state | HIGH |
-| Data change edge | Falling |
-| Data Sanpling Edge | Rising |
-| CPOL | 1 / HIGH |
-| CPHA | 1 / Second Edge |
-| SPI Mode | Mode 3 |
-| CS active level | LOW | 
+| Özellik              | Değer           |     |
+| -------------------- | --------------- | --- |
+| Maximum SPI clock    | 10 MHz          |     |
+| Minimum Clock Period | 100 ns          |     |
+| Clock idle state     | HIGH            |     |
+| Data change edge     | Falling         |     |
+| Data Sanpling Edge   | Rising          |     |
+| CPOL                 | 1 / HIGH        |     |
+| CPHA                 | 1 / Second Edge |     |
+| SPI Mode             | Mode 3          |     |
+| CS active level      | LOW             |     |
 
 ### 4.6 WHO_AM_I ve Register Yapısı
 
